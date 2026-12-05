@@ -113,6 +113,14 @@ Documentation may be published in English and Vietnamese to make trading technol
 ## Project Status
 
 Early stage — actively being developed and documented.
+## Documentation
+
+### Order Flow
+
+Our beginner-friendly guides to understanding market activity and order flow analysis.
+
+- [01 - Understanding Order Flow](docs/order-flow/01-order-flow-basics.md): Introduction to Bid Volume, Ask Volume, Delta, CVD, and Footprint Charts.
+
 
 Contributions, constructive feedback, and educational collaboration are welcome.
 
