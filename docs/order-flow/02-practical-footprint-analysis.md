@@ -27,7 +27,7 @@ The chart displays:
 - Volume distribution.
 - Session statistics.
 
-![NQ Footprint Chart - ATAS X](nq-footprint-bid-ask-example.png)
+![NQ Footprint Chart - ATAS X](<atas research.png>)
 
 *Figure 1. NQ Futures Footprint chart captured from ATAS X.*
 
